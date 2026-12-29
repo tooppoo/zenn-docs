@@ -23,7 +23,7 @@
   "homepage": "https://github.com/tooppoo/zenn-docs#readme",
   "devDependencies": {
     "dotenv": "18.0.10",
-    "js-yaml": "4.2.0",
+    "js-yaml": "4.3.2",
     "pino": "10.4.0",
     "prh-rules": "prh/rules",
     "textlint": "16.2.2",
