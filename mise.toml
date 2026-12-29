@@ -1,0 +1,6 @@
+[tools]
+"github:tooppoo/enozunu" = "0.10.0"
+"github:tooppoo/git-kura" = "0.2.1"
+
+node = "26.15.1"
+pnpm = "12.31.0"
